@@ -1,0 +1,8 @@
+{
+  "name": "Tree House Cafe",
+  "description": "A premium, award-winning experience for Tree House Cafe in Delhi, featuring an elegant luxury cafe design, 3D particles, curated menus, and smooth visual storytelling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
